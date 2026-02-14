@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+#controls {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: grid;
+  grid-template-columns: 50px 50px 50px;
+  grid-template-rows: 50px 50px 50px;
+  gap: 5px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+#controls button {
+  pointer-events: auto;
+  font-size: 16px;
+}
